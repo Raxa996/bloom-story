@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BLOOM STORY - Flowers & Gifts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Montserrat', 'sans-serif'],
+              display: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              primary: '#FFFFFF', 
+              accent: '#FF005C', // Vibrant Fuchsia/Red
+              accentHover: '#D6004D',
+              background: '#FFFFFF', // Pure White
+              surface: '#FAFAFA', 
+              surfaceLight: '#F3F3F3', 
+              text: '#1A1A1A', // Sharp Black
+              textDim: '#666666', 
+            },
+            animation: {
+              'fade-up': 'fadeUp 0.8s ease-out forwards',
+              'zoom-in': 'zoomIn 10s ease-out infinite alternate',
+            },
+            keyframes: {
+              fadeUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              zoomIn: {
+                '0%': { transform: 'scale(1)' },
+                '100%': { transform: 'scale(1.1)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      html { scroll-behavior: smooth; }
+      body { 
+        font-family: 'Montserrat', sans-serif; 
+        background-color: #FFFFFF;
+        color: #1A1A1A;
+      }
+      h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; }
+      
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: #FFF; }
+      ::-webkit-scrollbar-thumb { background: #FF005C; }
+    </style>
+
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0"
+  }
+}
+</script>
+  <script type="module" crossorigin src="./script.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
